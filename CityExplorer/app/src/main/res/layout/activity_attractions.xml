@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/poi_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    tools:context=".AttractionsActivity">
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/attraction_fragment_container"
+        android:name="com.example.cityexplorer.AttractionsListFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/view_fragment_container"
+        android:name="com.example.cityexplorer.AttractionsViewFragment"
+        android:layout_width="0dp"
+        android:layout_height="match_parent" />
+</LinearLayout>

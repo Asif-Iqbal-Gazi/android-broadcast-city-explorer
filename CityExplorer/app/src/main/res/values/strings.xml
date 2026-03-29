@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">City Explorer</string>
+
+    <string-array name="Attractions_List">
+        <item>Lincoln Park Zoo</item>
+        <item>Navy Pier</item>
+        <item>Museum of Science and Industry</item>
+        <item>The Art Institute of Chicago</item>
+        <item>TILT!</item>
+        <item>Willis Tower</item>
+        <item>Field Museum of Natural History</item>
+        <item>Shedd Aquarium</item>
+    </string-array>
+    <string-array name="Attractions_WebLinks">
+        <item>https://www.lpzoo.org/</item>
+        <item>https://navypier.org/</item>
+        <item>https://www.msichicago.org/</item>
+        <item>https://www.artic.edu/</item>
+        <item>https://360chicago.com/tilt</item>
+        <item>https://www.willistower.com/</item>
+        <item>https://fieldmuseum.org/</item>
+        <item>https://www.sheddaquarium.org/</item>
+    </string-array>
+    <string-array name="Restaurants_List">
+        <item>Superdawg</item>
+        <item>Lost Larson</item>
+        <item>Smoque BBQ</item>
+        <item>Honey Butter Fried Chicken</item>
+        <item>Mi Tocaya Antojería</item>
+        <item>Galit</item>
+        <item>Redhot Ranch</item>
+    </string-array>
+    <string-array name="Restaurant_WebLinks">
+        <item>http://www.superdawg.com/</item>
+        <item>https://www.lostlarson.com/</item>
+        <item>https://smoquebbq.com/</item>
+        <item>https://www.honeybutter.com/</item>
+        <item>https://www.mitocaya.com/</item>
+        <item>https://www.galitrestaurant.com/</item>
+        <item>https://www.redhotranchchicago.com/</item>
+    </string-array>
+
+    <string name="menu_attractions">Attractions</string>
+    <string name="menu_restaurants">Restaurants</string>
+</resources>

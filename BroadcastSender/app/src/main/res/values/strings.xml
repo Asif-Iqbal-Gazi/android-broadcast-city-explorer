@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Broadcast Sender</string>
+    <string name="point_of_attractions">Points of Interest</string>
+    <string name="city_attraction_btn">Attractions</string>
+    <string name="restaurants">Restaurants</string>
+    <string name="restaurants_btn">Restaurants</string>
+    <string name="manifest_permission">Broadcast permission</string>
+    <string name="manifest_desc">Required to send city events to CityExplorer</string>
+</resources>
