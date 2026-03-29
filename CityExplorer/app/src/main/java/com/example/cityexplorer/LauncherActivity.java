@@ -2,6 +2,7 @@ package com.example.cityexplorer;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.ActivityCompat;
+import androidx.core.content.ContextCompat;
 
 import android.content.IntentFilter;
 import android.content.pm.PackageManager;
@@ -28,8 +29,12 @@ public class LauncherActivity extends AppCompatActivity {
         attractionsReceiver = new AttractionsReceiver();
         restaurantReceiver = new RestaurantReceiver();
 
-        registerReceiver(attractionsReceiver, new IntentFilter(ACTION_ATTRACTIONS), PERMISSION, null);
-        registerReceiver(restaurantReceiver, new IntentFilter(ACTION_RESTAURANTS), PERMISSION, null);
+        ContextCompat.registerReceiver(this, attractionsReceiver,
+                new IntentFilter(ACTION_ATTRACTIONS), PERMISSION, null,
+                ContextCompat.RECEIVER_EXPORTED);
+        ContextCompat.registerReceiver(this, restaurantReceiver,
+                new IntentFilter(ACTION_RESTAURANTS), PERMISSION, null,
+                ContextCompat.RECEIVER_EXPORTED);
     }
 
     private void checkPermission() {
